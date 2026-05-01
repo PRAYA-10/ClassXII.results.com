@@ -111,6 +111,65 @@
         "Chemistry": 85,
         "Biology": 89
       }
+    },
+    {
+      "rollNumber": "15607722",
+      "dob": "26/07/2008",
+      "name": "PRATIK KRISHNAT PATIL",
+      "fathersName": "KRISHNAT DAGADU PATIL",
+      "mothersName": "SANGITA KRISHNAT PATIL",
+      "schoolName": "JAWAHAR NAVODAYA VIDYALAYA KAGAL KOLHAPUR",
+      "stream": "PCM",
+      "subjects": [
+        {
+          "serialNumber": 1,
+          "subjectName": "Physics",
+          "totalTheoryMarks": 70,
+          "theoryMarksObtained": 62,
+          "totalPracticalMarks": 30,
+          "practicalMarksObtained": 28
+        },
+        {
+          "serialNumber": 2,
+          "subjectName": "Chemistry",
+          "totalTheoryMarks": 70,
+          "theoryMarksObtained": 65,
+          "totalPracticalMarks": 30,
+          "practicalMarksObtained": 27
+        },
+        {
+          "serialNumber": 3,
+          "subjectName": "Mathematics",
+          "totalTheoryMarks": 80,
+          "theoryMarksObtained": 75,
+          "totalPracticalMarks": 20,
+          "practicalMarksObtained": 18
+        },
+        {
+          "serialNumber": 4,
+          "subjectName": "English",
+          "totalTheoryMarks": 80,
+          "theoryMarksObtained": 72,
+          "totalPracticalMarks": 20,
+          "practicalMarksObtained": 16
+        },
+        {
+          "serialNumber": 5,
+          "subjectName": "Hindi",
+          "totalTheoryMarks": 80,
+          "theoryMarksObtained": 68,
+          "totalPracticalMarks": 20,
+          "practicalMarksObtained": 17
+        },
+        {
+          "serialNumber": 6,
+          "subjectName": "Yoga",
+          "totalTheoryMarks": 50,
+          "theoryMarksObtained": 48,
+          "totalPracticalMarks": 50,
+          "practicalMarksObtained": 45
+        }
+      ]
     }
   ]
 }
