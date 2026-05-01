@@ -1,0 +1,116 @@
+{
+  "students": [
+    {
+      "rollNumber": "001",
+      "dob": "15/03/2008",
+      "name": "Aman Kumar Singh",
+      "stream": "PCM",
+      "marks": {
+        "Physics": 92,
+        "Chemistry": 88,
+        "Mathematics": 95
+      }
+    },
+    {
+      "rollNumber": "002",
+      "dob": "22/07/2008",
+      "name": "Priya Sharma",
+      "stream": "PCB",
+      "marks": {
+        "Physics": 85,
+        "Chemistry": 90,
+        "Biology": 92
+      }
+    },
+    {
+      "rollNumber": "003",
+      "dob": "10/11/2007",
+      "name": "Rajesh Patel",
+      "stream": "PCM",
+      "marks": {
+        "Physics": 78,
+        "Chemistry": 82,
+        "Mathematics": 88
+      }
+    },
+    {
+      "rollNumber": "004",
+      "dob": "05/05/2008",
+      "name": "Neha Verma",
+      "stream": "PCB",
+      "marks": {
+        "Physics": 88,
+        "Chemistry": 91,
+        "Biology": 87
+      }
+    },
+    {
+      "rollNumber": "005",
+      "dob": "18/08/2008",
+      "name": "Vikram Gupta",
+      "stream": "PCMB",
+      "marks": {
+        "Physics": 75,
+        "Chemistry": 79,
+        "Mathematics": 82,
+        "Biology": 76
+      }
+    },
+    {
+      "rollNumber": "006",
+      "dob": "25/12/2007",
+      "name": "Sneha Desai",
+      "stream": "PCM",
+      "marks": {
+        "Physics": 95,
+        "Chemistry": 93,
+        "Mathematics": 97
+      }
+    },
+    {
+      "rollNumber": "007",
+      "dob": "08/02/2008",
+      "name": "Arjun Nair",
+      "stream": "PCB",
+      "marks": {
+        "Physics": 65,
+        "Chemistry": 68,
+        "Biology": 70
+      }
+    },
+    {
+      "rollNumber": "008",
+      "dob": "14/06/2008",
+      "name": "Isha Chopra",
+      "stream": "PCMB",
+      "marks": {
+        "Physics": 89,
+        "Chemistry": 86,
+        "Mathematics": 91,
+        "Biology": 88
+      }
+    },
+    {
+      "rollNumber": "009",
+      "dob": "30/09/2008",
+      "name": "Rohan Singh",
+      "stream": "PCM",
+      "marks": {
+        "Physics": 45,
+        "Chemistry": 52,
+        "Mathematics": 58
+      }
+    },
+    {
+      "rollNumber": "010",
+      "dob": "12/04/2008",
+      "name": "Aisha Khan",
+      "stream": "PCB",
+      "marks": {
+        "Physics": 82,
+        "Chemistry": 85,
+        "Biology": 89
+      }
+    }
+  ]
+}
